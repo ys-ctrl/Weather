@@ -1,0 +1,19 @@
+body{
+    min-height: 100dvh;
+    background-image: url(../imgs/background.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+
+
+}
+.card {
+    padding: 10px 20px;
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 16px;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+    backdrop-filter: blur(5px);
+    border: 1px solid rgba(216, 166, 166, 0.3);
+    height: 100% !important;
+    color: white;
+}
