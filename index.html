@@ -3,6 +3,7 @@
 
 <head>
     <meta charset="UTF-8">
+    <link rel="icon" type="image/svg+xml" href="/imgs/weather.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="./css/all.min.css">
     <link rel="stylesheet" href="./css/bootstrap.min.css">
@@ -20,7 +21,8 @@
             <section class="py-4">
                 <h1 class="text-center text-white py-3">Weather App</h1>
                 <div class="position-relative w-75 m-auto mb-5 ">
-                    <input type="search" id="search" class="form-control rounded-3" placeholder="Enter your city">
+                    <label for="search" class="sr-only">Enter your city</label>
+                    <input type="search" id="search" class="form-control rounded-3" placeholder="Enter your city" aria-label="Search for a City or Country" >
                 </div>
             </section>
             <section>

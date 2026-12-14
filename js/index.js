@@ -57,7 +57,7 @@ const displayWeatherData = (list) => {
                                 ${i == 0 ? `<div class="d-flex justify-content-between align-items-center py-2">
                                     <span>
                                         <i class="fa-solid fa-umbrella"></i>
-                                        ${weatherData.forecast.forecastday[0].day.daily_will_it_rain}%
+                                        ${weatherData.forecast.forecastday[0].day.daily_chance_of_rain}%
                                     </span>
                                      <span>
                                         <i class="fa-solid fa-wind"></i>
