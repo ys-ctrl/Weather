@@ -36,7 +36,7 @@ const displayWeatherData = (list) => {
         
         bb +=  `
         <div class=" col-md-4">
-                        <div class="card">
+                        <div class="card fw-semibold">
                                 ${ i === 0 ? `<div class="d-flex justify-content-between align-items-center fs-2 px-2 ">
                                     <p>${weekday}</p>
                                     <p>${day}${month}</p>` : `<div class="text-center fs-2 px-2">
